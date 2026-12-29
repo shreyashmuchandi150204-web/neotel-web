@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-neotel-indigo: #4a59a7;
+  --color-neotel-indigo-dark: #4052a6;
+  --color-neotel-navy: #253a7d;
+  --color-neotel-navy-deep: #233a7e;
+  --color-neotel-periwinkle: #a7aed5;
+  --color-neotel-soft-blue: #6775b5;
+  --color-neotel-gold: #dba818;
+  --color-neotel-gold-bright: #f9b616;
+  --color-neotel-gold-alt: #f8b517;
+  --color-neotel-gold-hover: #c9961a;
+  --color-neotel-canvas: #f7f7fa;
+  --color-neotel-border: #e8e8eb;
+  --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Roboto", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #f7f7fa;
+  color: #111827;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth fade transition for hero carousel */
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: heroFadeIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+}
+
+/* Animated underline for text links inside page content */
+.u-underline {
+  position: relative;
+}
+
+.u-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.u-underline:hover::after,
+.u-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Consistent keyboard focus ring across the site */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid #4a59a7;
+  outline-offset: 2px;
+}
+
+:where(a, button):focus:not(:focus-visible) {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
