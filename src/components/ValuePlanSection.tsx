@@ -19,7 +19,7 @@ export default function ValuePlanSection() {
   return (
     <section
       id="value-plan"
-      className="w-full bg-[#141B38] text-white py-16 sm:py-20"
+      className="w-full bg-[#182457] text-white py-16 sm:py-20"
     >
       <div className="max-w-[1280px] mx-auto px-5 lg:px-8">
         {/* Centered Dark Section Header (matching Nafiab dark "Choose Your Internet Pack By Speed" band) */}
@@ -41,7 +41,7 @@ export default function ValuePlanSection() {
               href="/buy"
               className={`rounded-xl py-3 px-2 text-center text-xs font-bold transition-all border ${
                 idx === 0
-                  ? "bg-white text-[#253A7D] border-[#F9B616] ring-2 ring-[#F9B616] shadow-md"
+                  ? "bg-[#F9B616] text-[#131D44] border-[#F9B616] ring-2 ring-[#F9B616] shadow-md"
                   : "bg-white/95 hover:bg-white text-[#141B38] border-transparent hover:-translate-y-0.5 hover:shadow-md"
               }`}
             >
@@ -50,8 +50,8 @@ export default function ValuePlanSection() {
           ))}
         </div>
 
-        {/* Nested Crisp White Card Container (matching Nafiab white detail card inside dark band) */}
-        <div className="mt-10 bg-white text-gray-900 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_24px_60px_-18px_rgba(0,0,0,0.45)] ring-1 ring-white/60 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        {/* Nested Crisp Card Container inside dark band */}
+        <div className="mt-10 bg-[#131D44] rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_24px_60px_-18px_rgba(0,0,0,0.45)] ring-1 ring-[rgba(255,255,255,0.06)] grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           <div className="lg:col-span-7">
             <Link
               href="/buy"
@@ -71,7 +71,7 @@ export default function ValuePlanSection() {
               Neotel Voice App
             </span>
 
-            <h3 className="text-xl sm:text-2xl lg:text-[26px] font-bold text-[#141B38] leading-snug">
+            <h3 className="text-xl sm:text-2xl lg:text-[26px] font-bold text-[#F9B616] leading-snug">
               Download this app to make voice calls on the Neotel network from
               Android devices
             </h3>
@@ -80,7 +80,7 @@ export default function ValuePlanSection() {
               <a
                 href={NEOTEL_INFO.apkDownloadUrl}
                 download="Neotel 1.2.69 2.apk"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#F9B616] hover:bg-[#e5a40f] text-black font-bold text-sm shadow-sm hover:-translate-y-0.5 transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-[#131D44] hover:bg-[#182457] text-[#F9B616] font-bold text-sm shadow-sm hover:-translate-y-0.5 transition-all"
               >
                 <Download className="w-4 h-4" aria-hidden="true" />
                 <span>Download App</span>
@@ -88,7 +88,7 @@ export default function ValuePlanSection() {
 
               <Link
                 href="/buy"
-                className="inline-flex items-center gap-1.5 px-6 py-3.5 rounded-md bg-[#4A59A7] hover:bg-[#253A7D] text-white font-bold text-sm transition-colors"
+                className="inline-flex items-center gap-1.5 px-6 py-3.5 rounded-md bg-[#131D44] hover:bg-[#182457] text-[#F9B616] font-bold text-sm transition-colors"
               >
                 <span>Recharge Now</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />

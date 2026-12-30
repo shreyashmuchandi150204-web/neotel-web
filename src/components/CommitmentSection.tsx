@@ -13,7 +13,7 @@ export default function CommitmentSection() {
   };
 
   return (
-    <section className="w-full bg-white py-14 sm:py-18 lg:py-22">
+    <section className="w-full bg-[#131D44] py-14 sm:py-18 lg:py-22 border-t border-white/10">
       <div className="max-w-[1280px] mx-auto px-5 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           {/* Left 6 cols: Nafiab-Style Two-Photo Staggered Collage + Floating Brand Badge */}
@@ -53,26 +53,26 @@ export default function CommitmentSection() {
 
           {/* Right 6 cols: Eyebrow, Heading, Intro, 2 Feature Rows, CTA + Phone (matching Nafiab) */}
           <div className="lg:col-span-6 text-left">
-            <p className="inline-flex items-center gap-2 rounded-full bg-[#4A59A7]/10 px-3.5 py-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#4A59A7]">
+            <p className="inline-flex items-center gap-2 rounded-full bg-[#F9B616]/10 px-3.5 py-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#F9B616]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#F9B616]" aria-hidden="true" />
               {HOME_COMMITMENT_BANNER.headingLine1}
             </p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#141B38] tracking-tight leading-[1.15]">
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#F9B616] tracking-tight leading-[1.15]">
               {HOME_COMMITMENT_BANNER.headingLine2}
             </h2>
 
-            <p className="mt-4 text-[15px] sm:text-base text-gray-600 leading-relaxed">
+            <p className="mt-4 text-[15px] sm:text-base text-white/60 leading-relaxed">
               {HOME_COMMITMENT_BANNER.body}
             </p>
 
             {/* 2 Mini Feature Rows */}
             <div className="mt-8 space-y-4">
-              <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-[#F7F7FA] border border-[#E8E8EB] hover:border-[#4A59A7]/30 hover:shadow-sm transition-all">
-                <div className="w-11 h-11 rounded-lg bg-[#4A59A7]/10 text-[#4A59A7] flex items-center justify-center shrink-0">
+              <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-[#131D44] border border-white/10 hover:border-[#F9B616]/30 hover:shadow-sm transition-all">
+                <div className="w-11 h-11 rounded-lg bg-[#F9B616]/10 text-[#F9B616] flex items-center justify-center shrink-0">
                   <Zap className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-[#141B38]">
+                  <h3 className="text-sm font-bold text-[#F9B616]">
                     Cutting-Edge 5G Plus Technology
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-600 mt-0.5">
@@ -82,12 +82,12 @@ export default function CommitmentSection() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-[#F7F7FA] border border-[#E8E8EB] hover:border-[#4A59A7]/30 hover:shadow-sm transition-all">
-                <div className="w-11 h-11 rounded-lg bg-[#4A59A7]/10 text-[#4A59A7] flex items-center justify-center shrink-0">
+              <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-[#131D44] border border-white/10 hover:border-[#F9B616]/30 hover:shadow-sm transition-all">
+                <div className="w-11 h-11 rounded-lg bg-[#F9B616]/10 text-[#F9B616] flex items-center justify-center shrink-0">
                   <ShieldCheck className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-[#141B38]">
+                  <h3 className="text-sm font-bold text-[#F9B616]">
                     Global Reach, Local Roots
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-600 mt-0.5">
@@ -103,7 +103,7 @@ export default function CommitmentSection() {
               <button
                 type="button"
                 onClick={scrollToPlans}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#4A59A7] hover:bg-[#253A7D] text-white font-bold text-sm px-7 py-3.5 shadow-sm transition-all cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#131D44] hover:bg-[#182457] text-[#F9B616] font-bold text-sm px-7 py-3.5 shadow-sm transition-all cursor-pointer"
               >
                 Get Started
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -113,14 +113,14 @@ export default function CommitmentSection() {
                 href="tel:+6742222123"
                 className="inline-flex items-center gap-3 group"
               >
-                <span className="w-11 h-11 rounded-full bg-[#F9B616]/15 text-[#4A59A7] flex items-center justify-center group-hover:bg-[#F9B616] group-hover:text-black transition-colors">
+                <span className="w-11 h-11 rounded-full bg-[#F9B616]/15 text-[#F9B616] flex items-center justify-center group-hover:bg-[#F9B616] group-hover:text-[#131D44] transition-colors">
                   <PhoneCall className="w-5 h-5" aria-hidden="true" />
                 </span>
                 <span>
-                  <span className="block text-xs text-gray-500">
+                  <span className="block text-xs text-white/60">
                     Call us {NEOTEL_INFO.hours}
                   </span>
-                  <span className="block text-sm font-bold text-[#141B38] group-hover:text-[#4A59A7]">
+                  <span className="block text-sm font-bold text-[#F9B616] group-hover:text-[#F9B616]">
                     {NEOTEL_INFO.phoneInternational}
                   </span>
                 </span>

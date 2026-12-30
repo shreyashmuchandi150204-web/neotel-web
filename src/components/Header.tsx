@@ -103,14 +103,14 @@ export default function Header() {
     <>
       <header
         ref={navRef}
-        className={`fixed top-0 left-0 right-0 z-50 bg-white transition-shadow duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-50 bg-[#131D44] transition-shadow duration-300 ${
           scrolled
-            ? "shadow-[0_8px_28px_-10px_rgba(20,27,56,0.2)]"
-            : "shadow-[0_1px_0_0_#E8E8EB]"
+            ? "shadow-[0_8px_28px_-10px_rgba(19,29,68,0.45)]"
+            : "shadow-[0_1px_0_0_rgba(255,255,255,0.08)]"
         }`}
       >
-        {/* Top Colored Brand Strip (matching Nafiab top ribbon in Neotel Indigo) */}
-        <div className="hidden sm:block bg-[#4A59A7] text-white">
+        {/* Top Colored Brand Strip (matching Nafiab top ribbon in Neotel Navy Deep) */}
+        <div className="hidden sm:block bg-[#182457] text-white">
           <div className="max-w-[1280px] mx-auto px-5 lg:px-8 h-9 flex items-center justify-between gap-4 text-[11px] leading-none">
             <div className="flex items-center gap-5 lg:gap-9 min-w-0 overflow-hidden">
               {TOP_UTILITY_ITEMS.map((item) => (
@@ -157,8 +157,8 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Crisp White Main Navigation Bar */}
-        <div className="max-w-[1280px] mx-auto px-5 lg:px-8 h-16 sm:h-[68px] flex items-center justify-between gap-4 bg-white">
+        {/* Crisp Navy Main Navigation Bar */}
+        <div className="max-w-[1280px] mx-auto px-5 lg:px-8 h-16 sm:h-[68px] flex items-center justify-between gap-4 bg-[#131D44]">
           <Link
             href="/"
             className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A59A7] rounded-lg"
@@ -188,8 +188,8 @@ export default function Header() {
 
               const navItemClass = `inline-flex items-center gap-1 px-3 py-2 text-[14px] font-semibold rounded-md transition-colors ${
                 isActive || isOpen
-                  ? "text-[#4A59A7]"
-                  : "text-gray-800 hover:text-[#4A59A7] hover:bg-[#F7F7FA]"
+                  ? "text-[#F9B616]"
+                  : "text-white/85 hover:text-white hover:bg-white/10"
               }`;
 
               if (!item.submenu) {
@@ -223,7 +223,7 @@ export default function Header() {
                     <span>{item.label}</span>
                     <ChevronDown
                       className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                        isOpen ? "rotate-180 text-[#4A59A7]" : ""
+                        isOpen ? "rotate-180 text-[#F9B616]" : ""
                       }`}
                       aria-hidden="true"
                     />
@@ -231,7 +231,7 @@ export default function Header() {
 
                   {isOpen && (
                     <div className="absolute left-0 top-full pt-1.5 w-52 z-50">
-                      <div className="bg-white rounded-xl border border-[#E8E8EB] shadow-[0_18px_40px_-14px_rgba(35,58,126,0.28)] py-1.5 overflow-hidden">
+                      <div className="bg-[#182457] rounded-xl border border-white/10 shadow-[0_18px_40px_-14px_rgba(0,0,0,0.5)] py-1.5 overflow-hidden">
                         {item.submenu.map((sub) => (
                           <Link
                             key={sub.href}
@@ -239,8 +239,8 @@ export default function Header() {
                             onClick={() => setOpenDropdown(null)}
                             className={`block px-4 py-2.5 text-sm transition-colors ${
                               pathname === sub.href
-                                ? "bg-[#4A59A7]/10 text-[#4A59A7] font-semibold"
-                                : "text-gray-800 hover:bg-[#F7F7FA] hover:text-[#4A59A7]"
+                                ? "bg-white/10 text-[#F9B616] font-semibold"
+                                : "text-white/85 hover:bg-white/5 hover:text-white"
                             }`}
                           >
                             {sub.label}
@@ -258,7 +258,7 @@ export default function Header() {
           <div className="hidden sm:flex items-center gap-3 shrink-0">
             <a
               href={NEOTEL_INFO.selfcareUrl}
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-md bg-[#4A59A7] hover:bg-[#253A7D] text-white text-xs lg:text-[13px] font-semibold shadow-sm transition-all hover:-translate-y-px"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-md bg-[#DBA818] hover:bg-[#C9961A] text-black text-xs lg:text-[13px] font-bold shadow-sm transition-all hover:-translate-y-px"
             >
               <UserPlus className="w-3.5 h-3.5" aria-hidden="true" />
               <span>Register/Login</span>
@@ -268,7 +268,7 @@ export default function Header() {
           {/* Mobile Menu Trigger */}
           <button
             type="button"
-            className="sm:hidden p-2 rounded-lg text-gray-800 hover:bg-gray-100 transition-colors"
+            className="sm:hidden p-2 rounded-lg text-white/90 hover:bg-white/10 transition-colors"
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
           >
@@ -281,22 +281,22 @@ export default function Header() {
       {mobileOpen && (
         <div className="fixed inset-0 z-50 sm:hidden">
           <div
-            className="fixed inset-0 bg-black/35 backdrop-blur-xs"
+            className="fixed inset-0 bg-black/50 backdrop-blur-xs"
             onClick={() => setMobileOpen(false)}
           />
-          <aside className="fixed top-0 right-0 bottom-0 w-72 bg-white shadow-2xl flex flex-col z-10 animate-hero-in">
-            <div className="flex items-center justify-between px-5 py-4 border-b border-[#E8E8EB]">
+          <aside className="fixed top-0 right-0 bottom-0 w-72 bg-[#131D44] text-white shadow-2xl flex flex-col z-10 animate-hero-in">
+            <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={NEOTEL_INFO.logoSrc}
                 alt="Neotel Logo"
-                className="h-10 w-auto object-contain"
+                className="h-10 w-auto object-contain brightness-0 invert"
               />
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}
                 aria-label="Close navigation menu"
-                className="p-1.5 rounded-lg text-gray-700 hover:bg-gray-100"
+                className="p-1.5 rounded-lg text-white/80 hover:bg-white/10"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -310,7 +310,7 @@ export default function Header() {
                       key={item.label}
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block px-3.5 py-2.5 rounded-lg text-[15px] font-medium text-gray-900 hover:bg-[#F7F7FA] hover:text-[#4A59A7]"
+                      className="block px-3.5 py-2.5 rounded-lg text-[15px] font-medium text-white/90 hover:bg-white/10 hover:text-white"
                     >
                       {item.label}
                     </Link>
@@ -328,7 +328,7 @@ export default function Header() {
                           [item.label]: !prev[item.label],
                         }))
                       }
-                      className="w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg text-[15px] font-medium text-gray-900 hover:bg-[#F7F7FA] hover:text-[#4A59A7]"
+                      className="w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg text-[15px] font-medium text-white/90 hover:bg-white/10 hover:text-white"
                     >
                       <span>{item.label}</span>
                       <ChevronDown
@@ -344,7 +344,7 @@ export default function Header() {
                             key={sub.href}
                             href={sub.href}
                             onClick={() => setMobileOpen(false)}
-                            className="block px-3 py-2 rounded-lg text-sm text-gray-700 hover:bg-[#F7F7FA] hover:text-[#4A59A7]"
+                            className="block px-3 py-2 rounded-lg text-sm text-white/75 hover:bg-white/10 hover:text-white"
                           >
                             {sub.label}
                           </Link>
@@ -355,15 +355,15 @@ export default function Header() {
                 );
               })}
 
-              <div className="pt-4 mt-4 border-t border-[#E8E8EB] px-2 space-y-3">
+              <div className="pt-4 mt-4 border-t border-white/10 px-2 space-y-3">
                 <a
                   href={NEOTEL_INFO.selfcareUrl}
-                  className="flex items-center justify-center gap-2 w-full py-2.5 rounded-md bg-[#4A59A7] text-white text-sm font-semibold shadow-sm"
+                  className="flex items-center justify-center gap-2 w-full py-2.5 rounded-md bg-[#DBA818] text-black text-sm font-bold shadow-sm"
                 >
                   <UserPlus className="w-4 h-4" />
                   <span>Register/Login</span>
                 </a>
-                <div className="text-xs text-gray-500 space-y-1 px-1">
+                <div className="text-xs text-white/60 space-y-1 px-1">
                   <p>{NEOTEL_INFO.storeShort}</p>
                   <p>{NEOTEL_INFO.email}</p>
                   <p>{NEOTEL_INFO.hours}</p>

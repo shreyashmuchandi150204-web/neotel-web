@@ -27,7 +27,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="relative w-full bg-white pb-6"
+      className="relative w-full bg-[#131D44] pb-6"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
@@ -145,9 +145,9 @@ export default function HeroCarousel() {
           {HOME_FEATURE_CARDS.map((card) => (
             <div
               key={card.title}
-              className="p-6 sm:p-8 flex items-start gap-4 hover:bg-[#F7F7FA]/70 transition-colors group"
+              className="p-6 sm:p-8 flex items-start gap-4 group-hover:bg-[#F9B616]/5 transition-colors group"
             >
-              <div className="w-12 h-12 rounded-full bg-[#4A59A7]/10 border border-[#4A59A7]/20 flex items-center justify-center shrink-0 p-2">
+              <div className="w-12 h-12 rounded-full bg-[#F9B616]/10 border border-[#F9B616]/20 flex items-center justify-center shrink-0 p-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={card.image}
@@ -156,10 +156,10 @@ export default function HeroCarousel() {
                 />
               </div>
               <div className="text-left">
-                <h2 className="text-base font-bold text-[#141B38]">
+                <h2 className="text-base font-bold text-[#F9B616]">
                   {card.title}
                 </h2>
-                <p className="mt-1.5 text-xs sm:text-[13px] text-gray-600 leading-relaxed">
+                <p className="mt-1.5 text-xs sm:text-[13px] text-white/60 leading-relaxed">
                   {card.content}
                 </p>
               </div>

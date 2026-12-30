@@ -52,22 +52,22 @@ export default function Footer() {
   const footerSocials = SOCIAL_LINKS.filter((s) => s.name !== "YouTube");
 
   return (
-    <footer className="w-full bg-white border-t-2 border-[#E8E8EB] text-gray-900">
+    <footer className="w-full bg-[#131D44] border-t-2 border-[#182457] text-white">
       <div className="max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12 py-12 lg:py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-8 text-center md:text-left">
           {/* Contact Column */}
           <div className="md:col-span-4 lg:col-span-3">
             <div className="flex flex-col md:flex-row items-center md:items-center gap-3 justify-center md:justify-start">
-              <div className="w-12 h-12 rounded-2xl bg-[#4A59A7]/10 flex items-center justify-center shrink-0">
-                <Headphones className="w-7 h-7 text-[#4A59A7]" aria-hidden="true" />
+              <div className="w-12 h-12 rounded-2xl bg-[#F9B616]/10 flex items-center justify-center shrink-0">
+                <Headphones className="w-7 h-7 text-[#F9B616]" aria-hidden="true" />
               </div>
               <div>
-                <p className="text-sm font-medium text-gray-500">
+                <p className="text-sm font-medium text-white/60">
                   Call us {NEOTEL_INFO.hours}
                 </p>
                 <a
                   href="tel:+6742222123"
-                  className="text-lg font-extrabold text-gray-950 hover:text-[#4A59A7] transition-colors"
+                  className="text-lg font-extrabold text-white hover:text-[#F9B616] transition-colors"
                 >
                   {NEOTEL_INFO.phoneInternational}
                 </a>
@@ -75,10 +75,10 @@ export default function Footer() {
             </div>
 
             <div className="mt-7">
-              <h3 className="text-base font-bold text-gray-950 mb-2">
+              <h3 className="text-base font-bold text-white mb-2">
                 Contact Info
               </h3>
-              <p className="text-[15px] text-gray-500 leading-relaxed">
+              <p className="text-[15px] text-white/70 leading-relaxed">
                 {NEOTEL_INFO.addressLines.map((line, i) => (
                   <React.Fragment key={line}>
                     {line}
@@ -96,7 +96,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.name}
-                  className="w-9 h-9 rounded-lg border border-[#E8E8EB] flex items-center justify-center text-gray-600 hover:text-white hover:bg-[#4A59A7] hover:border-[#4A59A7] transition-all"
+                  className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-white/70 hover:text-[#131D44] hover:bg-[#F9B616] hover:border-[#F9B616] transition-all"
                 >
                   <FooterSocialIcon name={s.name} />
                 </a>
@@ -108,14 +108,14 @@ export default function Footer() {
           <div className="md:col-span-8 lg:col-span-9 grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8">
             {FOOTER_COLUMNS.map((col) => (
               <div key={col.title}>
-                <h6 className="text-base font-bold text-gray-950 mb-4 pb-3 border-b border-[#E8E8EB]">
+                <h6 className="text-base font-bold text-white mb-4 pb-3 border-b border-[#182457]">
                   {col.title}
                 </h6>
                 <ul className="space-y-2.5">
                   {col.links.map((link) => (
                     <li key={link.name}>
                       {link.disabled || !link.href ? (
-                        <span className="text-[15px] text-gray-400 cursor-default select-none">
+                        <span className="text-[15px] text-white/40 cursor-default select-none">
                           {link.name}
                         </span>
                       ) : link.external ? (
@@ -123,14 +123,14 @@ export default function Footer() {
                           href={link.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="relative inline-block text-[15px] text-gray-500 hover:text-[#4A59A7] transition-colors after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-[#4A59A7] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300"
+                          className="relative inline-block text-[15px] text-white/70 hover:text-[#F9B616] transition-colors after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-[#F9B616] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300"
                         >
                           {link.name}
                         </a>
                       ) : (
                         <Link
                           href={link.href}
-                          className="relative inline-block text-[15px] text-gray-500 hover:text-[#4A59A7] transition-colors after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-[#4A59A7] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300"
+                          className="relative inline-block text-[15px] text-white/70 hover:text-[#F9B616] transition-colors after:absolute after:left-0 after:bottom-0 after:h-px after:w-full after:bg-[#F9B616] after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300"
                         >
                           {link.name}
                         </Link>
@@ -145,7 +145,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom Copyright Bar */}
-      <div className="bg-[#4A59A7] text-white text-center py-3 px-4">
+      <div className="bg-[#182457] text-white/80 text-center py-3 px-4">
         <p className="text-[15px] font-normal">
           © {NEOTEL_INFO.copyrightYear} by {NEOTEL_INFO.copyrightText}
         </p>
@@ -157,7 +157,7 @@ export default function Footer() {
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Scroll to top"
-          className="fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-[#4A59A7] text-white shadow-[0_8px_20px_rgba(74,89,167,0.4)] hover:bg-[#3B4A92] hover:-translate-y-0.5 transition-all flex items-center justify-center cursor-pointer"
+          className="fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-[#F9B616] text-[#131D44] shadow-[0_8px_20px_rgba(249,182,22,0.3)] hover:bg-white hover:-translate-y-0.5 transition-all flex items-center justify-center cursor-pointer"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
