@@ -14,14 +14,11 @@
   --color-neotel-gold-hover: #c9961a;
   --color-neotel-canvas: #f7f7fa;
   --color-neotel-border: #e8e8eb;
-<<<<<<< HEAD
-=======
   --color-neotel-teal: #042F2E;
   --color-neotel-teal-secondary: #0D9488;
   --color-neotel-teal-accent: #2DD4BF;
   --color-neotel-teal-light: #F8FAFC;
   --color-neotel-teal-slate: #94A3B8;
->>>>>>> b2012d2 (Rebuild homepage with NetBand-style professional template)
   --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: "Roboto", "Inter", ui-sans-serif, system-ui, sans-serif;
 }
