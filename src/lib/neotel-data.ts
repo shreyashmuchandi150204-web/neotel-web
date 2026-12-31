@@ -260,6 +260,36 @@ export const HOME_GET_READY = {
   ctaLabel: "Explore More",
 };
 
+export const NETBAND_TESTIMONIALS = [
+  {
+    name: "Nauru Local",
+    role: "Customer",
+    company: "Neotel",
+    content:
+      "Neotel's 5G Plus technology is a game-changer for our community. The speed is incredible and the reliability is unmatched. I can now stream HD content and work from home without any issues. Our entire island is better connected now.",
+    avatar: "/static/media/Deepak.cee891a14935fd4b45f0.jpeg",
+    rating: 5,
+  },
+  {
+    name: "Pacific Network Expert",
+    role: "Network Engineer",
+    company: "Telikom",
+    content:
+      "Working with Neotel on our 5G Plus rollout has been incredibly rewarding. The infrastructure is state-of-the-art and the performance exceeds all expectations. This is truly bringing Nauru into the future.",
+    avatar: "/static/media/DeepakImage.77a46d93c6d5184089ca.JPG",
+    rating: 5,
+  },
+  {
+    name: "Small Business Owner",
+    role: "Entrepreneur",
+    company: "Local Commerce",
+    content:
+      "As a small business owner, the connectivity Neotel provides is transforming how we operate. We can now process transactions online, serve customers better, and expand our reach beyond our island. The impact is huge.",
+    avatar: "/static/media/Deviceimg.edc20e37fe1463a04242.png",
+    rating: 5,
+  },
+];
+
 export const PARTNERS_LIST = [
   {
     image: "/static/media/SamsungCard.d4693dc98d48141d6660.jpg",
