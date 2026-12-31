@@ -19,7 +19,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
+<<<<<<< HEAD
     <html lang="en">
+=======
+    <html lang="en" suppressHydrationWarning>
+>>>>>>> b2012d2 (Rebuild homepage with NetBand-style professional template)
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
